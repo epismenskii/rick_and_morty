@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interdimensional Memory | Rick and Morty</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="../style/core.css">
+    <link rel="stylesheet" href="../style/minigame.css">
+</head>
+<body class="game-body">
+
+    <div class="header">
+        <div class="container">
+            <div class="inner_header">
+                <a href="../index.html">
+                    <div class="logotype">
+                        <img src="../images/Rick_and_Morty.svg" alt="Rick and Morty">
+                    </div>
+                </a>
+                <ul class="menu">
+                    <li class="menu_link"><a href="../index.html">Main</a></li>
+                    <li class="menu_link"><a href="characters.html">Characters</a></li>
+                    <li class="menu_link"><a href="minigame.html">Game</a></li>
+                    <li class="menu_link"><a href="plumbus.html">Plumbus</a></li>
+                </ul>
+                <button class="btn" id="btn-get">Order plumbus!</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-section">
+        <div class="game-inner">
+
+            <div class="game-hud">
+                <div class="hud-cell">
+                    <span class="hud-label">SCORE</span>
+                    <span class="hud-val" id="score">0</span>
+                </div>
+                <div class="hud-cell">
+                    <span class="hud-label">PAIRS</span>
+                    <span class="hud-val"><span id="pairs-found">0</span> / <span id="pairs-total">8</span></span>
+                </div>
+                <div class="hud-cell">
+                    <span class="hud-label">TIME</span>
+                    <span class="hud-val" id="timer">90</span>
+                </div>
+                <div class="hud-cell">
+                    <button class="btn hud-restart-btn" id="btn-restart">RESTART</button>
+                </div>
+            </div>
+
+            <div class="rick-quote-box" id="rick-quote"></div>
+
+            <div class="cards-grid" id="cards-grid"></div>
+
+        </div>
+    </div>
+
+    <!-- Start overlay -->
+    <div id="overlay-start" class="game-overlay">
+        <div class="game-overlay-content">
+            <div class="overlay-icon">⚗</div>
+            <h2 class="overlay-heading">INTERDIMENSIONAL MEMORY</h2>
+            <p class="overlay-sub">Find all matching character pairs before time runs out, Morty!</p>
+            <div class="rules-grid">
+                <span>CLICK</span><span>Flip a card</span>
+                <span>MATCH</span><span>+100 points</span>
+                <span>SPEED</span><span>Bonus for quick matches</span>
+            </div>
+            <button class="btn" id="btn-start">START GAME</button>
+            <p class="overlay-sub">Auto-start in <span id="auto-start-count">5</span>s</p>
+        </div>
+    </div>
+
+    <!-- Result overlay -->
+    <div id="overlay-result" class="game-overlay hidden">
+        <div class="game-overlay-content">
+            <div class="overlay-icon" id="result-icon">★</div>
+            <h2 class="overlay-heading" id="result-title">YOU WIN!</h2>
+            <p class="overlay-score">SCORE: <span id="result-score">0</span></p>
+            <p class="overlay-quote" id="result-quote"></p>
+            <button class="btn" id="btn-play-again">PLAY AGAIN</button>
+        </div>
+    </div>
+
+<script src="../js/nav.js"></script>
+<script src="../js/minigame.js"></script>
+</body>
+</html>

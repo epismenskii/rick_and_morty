@@ -1,0 +1,67 @@
+.about_plumbus {
+  margin: 150px 150px 50px;
+  color: white;
+}
+.about_plumbus h2 {
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.content {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+.content .text {
+  max-width: 800px;
+  font-size: 20px;
+}
+
+.content img {
+  width: 300px;
+  border-radius: 12px;
+}
+
+.btn_plm {
+  width: 300px;
+  height: 80px;
+  font-size: 22px;
+  cursor: pointer;
+  border: 2px solid var(--orange);
+  background: transparent;
+  color: var(--orange);
+  border-radius: 8px;
+  font-family: "Orbitron", sans-serif;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  box-shadow: 0 0 8px var(--orange), inset 0 0 8px rgba(57, 255, 20, 0.05);
+  transition: box-shadow 0.3s ease, background 0.3s ease;
+  margin-top: 50px;
+}
+.btn_plm:hover {
+  background: rgba(57, 255, 20, 0.08);
+  box-shadow: 0 0 18px var(--orange), 0 0 40px rgba(57, 255, 20, 0.3), inset 0 0 12px rgba(57, 255, 20, 0.1);
+}
+.btn_plm:active {
+  background: rgba(57, 255, 20, 0.15);
+  border: 2px solid var(--orange);
+}
+
+.block_video {
+  background: black;
+  padding: 50px 0;
+}
+
+.inner_block_video {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.instruction {
+  margin: 100px auto;
+}
+.instruction img {
+  display: block;
+  margin: 30px auto;
+}/*# sourceMappingURL=plumbus.css.map */

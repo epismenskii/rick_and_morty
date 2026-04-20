@@ -1,0 +1,802 @@
+[
+    {
+        "id": 1,
+        "name": "Rick Sanchez",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Citadel of Ricks",
+        "image": "https://rickandmortyapi.com/api/character/avatar/1.jpeg"
+    },
+    {
+        "id": 2,
+        "name": "Morty Smith",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Citadel of Ricks",
+        "image": "https://rickandmortyapi.com/api/character/avatar/2.jpeg"
+    },
+    {
+        "id": 3,
+        "name": "Summer Smith",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/3.jpeg"
+    },
+    {
+        "id": 4,
+        "name": "Beth Smith",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/4.jpeg"
+    },
+    {
+        "id": 5,
+        "name": "Jerry Smith",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/5.jpeg"
+    },
+    {
+        "id": 6,
+        "name": "Abradolf Lincler",
+        "species": "Human",
+        "status": "unknown",
+        "location": "Testicle Monster Dimension",
+        "image": "https://rickandmortyapi.com/api/character/avatar/7.jpeg"
+    },
+    {
+        "id": 7,
+        "name": "Alan Rails",
+        "species": "Human",
+        "status": "Dead",
+        "location": "Worldender's lair",
+        "image": "https://rickandmortyapi.com/api/character/avatar/10.jpeg"
+    },
+    {
+        "id": 8,
+        "name": "Annie",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Anatomy Park",
+        "image": "https://rickandmortyapi.com/api/character/avatar/17.jpeg"
+    },
+    {
+        "id": 9,
+        "name": "Baby Legs",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Interdimensional Cable",
+        "image": "https://rickandmortyapi.com/api/character/avatar/29.jpeg"
+    },
+    {
+        "id": 10,
+        "name": "Beth Sanchez",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Earth (C-500A)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/37.jpeg"
+    },
+    {
+        "id": 11,
+        "name": "Beth Smith",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Earth (C-137)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/38.jpeg"
+    },
+    {
+        "id": 12,
+        "name": "Beth's Mytholog",
+        "species": "Mythological Creature",
+        "status": "Dead",
+        "location": "Nuptia 4",
+        "image": "https://rickandmortyapi.com/api/character/avatar/40.jpeg"
+    },
+    {
+        "id": 13,
+        "name": "Birdperson",
+        "species": "Alien",
+        "status": "Alive",
+        "location": "Planet Squanch",
+        "image": "https://rickandmortyapi.com/api/character/avatar/47.jpeg"
+    },
+    {
+        "id": 14,
+        "name": "Blim Blam",
+        "species": "Alien",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/50.jpeg"
+    },
+    {
+        "id": 15,
+        "name": "Brad",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/58.jpeg"
+    },
+    {
+        "id": 16,
+        "name": "Concerto",
+        "species": "Humanoid",
+        "status": "Dead",
+        "location": "unknown",
+        "image": "https://rickandmortyapi.com/api/character/avatar/70.jpeg"
+    },
+    {
+        "id": 17,
+        "name": "Courier Flap",
+        "species": "Alien",
+        "status": "Alive",
+        "location": "Planet Squanch",
+        "image": "https://rickandmortyapi.com/api/character/avatar/75.jpeg"
+    },
+    {
+        "id": 18,
+        "name": "Crocubot",
+        "species": "Animal",
+        "status": "Dead",
+        "location": "Worldender's lair",
+        "image": "https://rickandmortyapi.com/api/character/avatar/81.jpeg"
+    },
+    {
+        "id": 19,
+        "name": "Cronenberg Rick",
+        "species": "Cronenberg",
+        "status": "unknown",
+        "location": "Earth (C-137)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/82.jpeg"
+    },
+    {
+        "id": 20,
+        "name": "Cronenberg Morty",
+        "species": "Cronenberg",
+        "status": "unknown",
+        "location": "Earth (C-137)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/83.jpeg"
+    },
+    {
+        "id": 21,
+        "name": "Diane Sanchez",
+        "species": "Human",
+        "status": "Dead",
+        "location": "Rick's Memories",
+        "image": "https://rickandmortyapi.com/api/character/avatar/94.jpeg"
+    },
+    {
+        "id": 22,
+        "name": "Doofus Rick",
+        "species": "Human",
+        "status": "unknown",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/103.jpeg"
+    },
+    {
+        "id": 23,
+        "name": "Dr. Wong",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/107.jpeg"
+    },
+    {
+        "id": 24,
+        "name": "Dr. Xenon Bloom",
+        "species": "Humanoid",
+        "status": "Dead",
+        "location": "Anatomy Park",
+        "image": "https://rickandmortyapi.com/api/character/avatar/108.jpeg"
+    },
+    {
+        "id": 25,
+        "name": "Ethan",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/115.jpeg"
+    },
+    {
+        "id": 26,
+        "name": "Evil Beth Clone",
+        "species": "Human",
+        "status": "Dead",
+        "location": "Earth (C-137)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/116.jpeg"
+    },
+    {
+        "id": 27,
+        "name": "Evil Morty",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Citadel of Ricks",
+        "image": "https://rickandmortyapi.com/api/character/avatar/118.jpeg"
+    },
+    {
+        "id": 28,
+        "name": "Evil Rick",
+        "species": "Humanoid",
+        "status": "Dead",
+        "location": "Citadel of Ricks",
+        "image": "https://rickandmortyapi.com/api/character/avatar/119.jpeg"
+    },
+    {
+        "id": 29,
+        "name": "Fart",
+        "species": "Alien",
+        "status": "Dead",
+        "location": "unknown",
+        "image": "https://rickandmortyapi.com/api/character/avatar/122.jpeg"
+    },
+    {
+        "id": 30,
+        "name": "Galactic Federation President",
+        "species": "Alien",
+        "status": "Dead",
+        "location": "unknown",
+        "image": "https://rickandmortyapi.com/api/character/avatar/130.jpeg"
+    },
+    {
+        "id": 31,
+        "name": "Gazorpazorpfield",
+        "species": "Alien",
+        "status": "Alive",
+        "location": "Interdimensional Cable",
+        "image": "https://rickandmortyapi.com/api/character/avatar/136.jpeg"
+    },
+    {
+        "id": 32,
+        "name": "General Nathan",
+        "species": "Human",
+        "status": "Dead",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/138.jpeg"
+    },
+    {
+        "id": 33,
+        "name": "Cornvelious Daniel",
+        "species": "Alien",
+        "status": "Dead",
+        "location": "Galactic Federation Prison",
+        "image": "https://rickandmortyapi.com/api/character/avatar/150.jpeg"
+    },
+    {
+        "id": 34,
+        "name": "Hemorrhage",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Post-Apocalyptic Earth",
+        "image": "https://rickandmortyapi.com/api/character/avatar/156.jpeg"
+    },
+    {
+        "id": 35,
+        "name": "Ice-T",
+        "species": "Alien",
+        "status": "Alive",
+        "location": "Alphabetrium",
+        "image": "https://rickandmortyapi.com/api/character/avatar/162.jpeg"
+    },
+    {
+        "id": 36,
+        "name": "Jaguar",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/171.jpeg"
+    },
+    {
+        "id": 37,
+        "name": "Jerry 5-126",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Jerryboree",
+        "image": "https://rickandmortyapi.com/api/character/avatar/174.jpeg"
+    },
+    {
+        "id": 38,
+        "name": "Jerry Smith",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Earth (C-137)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/175.jpeg"
+    },
+    {
+        "id": 39,
+        "name": "Jerry's Mytholog",
+        "species": "Mythological Creature",
+        "status": "Dead",
+        "location": "Nuptia 4",
+        "image": "https://rickandmortyapi.com/api/character/avatar/178.jpeg"
+    },
+    {
+        "id": 40,
+        "name": "Jessica",
+        "species": "Cronenberg",
+        "status": "Alive",
+        "location": "Earth (C-137)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/179.jpeg"
+    },
+    {
+        "id": 41,
+        "name": "Jessica's Friend",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/181.jpeg"
+    },
+    {
+        "id": 42,
+        "name": "Joyce Smith",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Earth (C-137)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/186.jpeg"
+    },
+    {
+        "id": 43,
+        "name": "King Jellybean",
+        "species": "Mythological Creature",
+        "status": "Dead",
+        "location": "Fantasy World",
+        "image": "https://rickandmortyapi.com/api/character/avatar/193.jpeg"
+    },
+    {
+        "id": 44,
+        "name": "Krombopulos Michael",
+        "species": "Alien",
+        "status": "Dead",
+        "location": "unknown",
+        "image": "https://rickandmortyapi.com/api/character/avatar/196.jpeg"
+    },
+    {
+        "id": 45,
+        "name": "Leonard Smith",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Earth (C-137)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/201.jpeg"
+    },
+    {
+        "id": 46,
+        "name": "Million Ants",
+        "species": "Animal",
+        "status": "Dead",
+        "location": "Worldender's lair",
+        "image": "https://rickandmortyapi.com/api/character/avatar/226.jpeg"
+    },
+    {
+        "id": 47,
+        "name": "Morty Jr.",
+        "species": "Humanoid",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/230.jpeg"
+    },
+    {
+        "id": 48,
+        "name": "Morty Smith",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Earth (Evil Rick's Target Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/232.jpeg"
+    },
+    {
+        "id": 49,
+        "name": "Mr. Goldenfold",
+        "species": "Cronenberg",
+        "status": "Alive",
+        "location": "Earth (C-137)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/239.jpeg"
+    },
+    {
+        "id": 50,
+        "name": "Mr. Meeseeks",
+        "species": "Humanoid",
+        "status": "unknown",
+        "location": "Earth (Fascist Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/242.jpeg"
+    },
+    {
+        "id": 51,
+        "name": "Mr. Needful",
+        "species": "Humanoid",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/243.jpeg"
+    },
+    {
+        "id": 52,
+        "name": "Mr. Poopybutthole",
+        "species": "Poopybutthole",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/244.jpeg"
+    },
+    {
+        "id": 53,
+        "name": "Amy Poopybutthole",
+        "species": "Poopybutthole",
+        "status": "Alive",
+        "location": "unknown",
+        "image": "https://rickandmortyapi.com/api/character/avatar/247.jpeg"
+    },
+    {
+        "id": 54,
+        "name": "Noob-Noob",
+        "species": "Poopybutthole",
+        "status": "Alive",
+        "location": "Vindicator's Base",
+        "image": "https://rickandmortyapi.com/api/character/avatar/252.jpeg"
+    },
+    {
+        "id": 55,
+        "name": "Pencilvester",
+        "species": "Alien",
+        "status": "Dead",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/259.jpeg"
+    },
+    {
+        "id": 56,
+        "name": "Pickle Rick",
+        "species": "unknown",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/265.jpeg"
+    },
+    {
+        "id": 57,
+        "name": "Prince Nebulon",
+        "species": "Alien",
+        "status": "Dead",
+        "location": "Zigerion's Base",
+        "image": "https://rickandmortyapi.com/api/character/avatar/270.jpeg"
+    },
+    {
+        "id": 58,
+        "name": "Principal Vagina",
+        "species": "Cronenberg",
+        "status": "Alive",
+        "location": "Earth (C-137)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/271.jpeg"
+    },
+    {
+        "id": 59,
+        "name": "Revolio Clockberg Jr.",
+        "species": "Alien",
+        "status": "unknown",
+        "location": "Gear World",
+        "image": "https://rickandmortyapi.com/api/character/avatar/282.jpeg"
+    },
+    {
+        "id": 60,
+        "name": "Rick Prime",
+        "species": "Human",
+        "status": "Dead",
+        "location": "Citadel of Ricks",
+        "image": "https://rickandmortyapi.com/api/character/avatar/285.jpeg"
+    },
+    {
+        "id": 61,
+        "name": "Scary Terry",
+        "species": "Mythological Creature",
+        "status": "Alive",
+        "location": "Mr. Goldenfold's dream",
+        "image": "https://rickandmortyapi.com/api/character/avatar/306.jpeg"
+    },
+    {
+        "id": 62,
+        "name": "Scroopy Noopers",
+        "species": "Alien",
+        "status": "Alive",
+        "location": "Pluto",
+        "image": "https://rickandmortyapi.com/api/character/avatar/307.jpeg"
+    },
+    {
+        "id": 63,
+        "name": "Shleemypants",
+        "species": "unknown",
+        "status": "Alive",
+        "location": "Snake Planet",
+        "image": "https://rickandmortyapi.com/api/character/avatar/313.jpeg"
+    },
+    {
+        "id": 64,
+        "name": "Shrimply Pibbles",
+        "species": "Alien",
+        "status": "Alive",
+        "location": "St. Gloopy Noops Hospital",
+        "image": "https://rickandmortyapi.com/api/character/avatar/321.jpeg"
+    },
+    {
+        "id": 65,
+        "name": "Sleepy Gary",
+        "species": "Alien",
+        "status": "Dead",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/324.jpeg"
+    },
+    {
+        "id": 66,
+        "name": "Slow Mobius",
+        "species": "Humanoid",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/327.jpeg"
+    },
+    {
+        "id": 67,
+        "name": "Snuffles (Snowball)",
+        "species": "Animal",
+        "status": "Alive",
+        "location": "unknown",
+        "image": "https://rickandmortyapi.com/api/character/avatar/329.jpeg"
+    },
+    {
+        "id": 68,
+        "name": "Squanchy",
+        "species": "Alien",
+        "status": "unknown",
+        "location": "Planet Squanch",
+        "image": "https://rickandmortyapi.com/api/character/avatar/331.jpeg"
+    },
+    {
+        "id": 69,
+        "name": "Stacy",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/332.jpeg"
+    },
+    {
+        "id": 70,
+        "name": "Summer Smith",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Earth (Evil Rick's Target Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/339.jpeg"
+    },
+    {
+        "id": 71,
+        "name": "Supernova",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Worldender's lair",
+        "image": "https://rickandmortyapi.com/api/character/avatar/340.jpeg"
+    },
+    {
+        "id": 72,
+        "name": "President Curtis",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/347.jpeg"
+    },
+    {
+        "id": 73,
+        "name": "Tiny Rick",
+        "species": "Human",
+        "status": "Dead",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/353.jpeg"
+    },
+    {
+        "id": 74,
+        "name": "Toxic Morty",
+        "species": "Humanoid",
+        "status": "Dead",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/360.jpeg"
+    },
+    {
+        "id": 75,
+        "name": "Toxic Rick",
+        "species": "Humanoid",
+        "status": "Dead",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/361.jpeg"
+    },
+    {
+        "id": 76,
+        "name": "Tricia Lange",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/365.jpeg"
+    },
+    {
+        "id": 77,
+        "name": "Unity",
+        "species": "Alien",
+        "status": "Alive",
+        "location": "Unity's Planet",
+        "image": "https://rickandmortyapi.com/api/character/avatar/372.jpeg"
+    },
+    {
+        "id": 78,
+        "name": "Vance Maximus",
+        "species": "Human",
+        "status": "Dead",
+        "location": "Worldender's lair",
+        "image": "https://rickandmortyapi.com/api/character/avatar/375.jpeg"
+    },
+    {
+        "id": 79,
+        "name": "Worldender",
+        "species": "Alien",
+        "status": "Dead",
+        "location": "Worldender's lair",
+        "image": "https://rickandmortyapi.com/api/character/avatar/382.jpeg"
+    },
+    {
+        "id": 80,
+        "name": "Zeep Xanflorp",
+        "species": "Humanoid",
+        "status": "Alive",
+        "location": "Rick's Battery Microverse",
+        "image": "https://rickandmortyapi.com/api/character/avatar/388.jpeg"
+    },
+    {
+        "id": 81,
+        "name": "Roy",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Roy: A Life Well Lived",
+        "image": "https://rickandmortyapi.com/api/character/avatar/393.jpeg"
+    },
+    {
+        "id": 82,
+        "name": "Glootie",
+        "species": "Alien",
+        "status": "Alive",
+        "location": "Monogatron Mothership",
+        "image": "https://rickandmortyapi.com/api/character/avatar/525.jpeg"
+    },
+    {
+        "id": 83,
+        "name": "Heistotron",
+        "species": "Robot",
+        "status": "Dead",
+        "location": "Heistotron Base",
+        "image": "https://rickandmortyapi.com/api/character/avatar/554.jpeg"
+    },
+    {
+        "id": 84,
+        "name": "Balthromaw",
+        "species": "Mythological Creature",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/562.jpeg"
+    },
+    {
+        "id": 85,
+        "name": "Talking Cat",
+        "species": "Animal",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/564.jpeg"
+    },
+    {
+        "id": 86,
+        "name": "Phoenixperson",
+        "species": "Alien",
+        "status": "Dead",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/592.jpeg"
+    },
+    {
+        "id": 87,
+        "name": "Tickets Please Guy",
+        "species": "Human",
+        "status": "Dead",
+        "location": "Non-Diegetic Alternative Reality",
+        "image": "https://rickandmortyapi.com/api/character/avatar/593.jpeg"
+    },
+    {
+        "id": 88,
+        "name": "Phoenixperson",
+        "species": "Alien",
+        "status": "Alive",
+        "location": "Story Train",
+        "image": "https://rickandmortyapi.com/api/character/avatar/617.jpeg"
+    },
+    {
+        "id": 89,
+        "name": "Storylord",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Ricks’s Story",
+        "image": "https://rickandmortyapi.com/api/character/avatar/625.jpeg"
+    },
+    {
+        "id": 90,
+        "name": "Tammy Guetermann",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Story Train",
+        "image": "https://rickandmortyapi.com/api/character/avatar/626.jpeg"
+    },
+    {
+        "id": 91,
+        "name": "Darth Poopybutthole",
+        "species": "Poopybutthole",
+        "status": "Alive",
+        "location": "Ricks’s Story",
+        "image": "https://rickandmortyapi.com/api/character/avatar/635.jpeg"
+    },
+    {
+        "id": 92,
+        "name": "Evil Morty",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Ricks’s Story",
+        "image": "https://rickandmortyapi.com/api/character/avatar/636.jpeg"
+    },
+    {
+        "id": 93,
+        "name": "Mr. Nimbus",
+        "species": "Mythological Creature",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/672.jpeg"
+    },
+    {
+        "id": 94,
+        "name": "Mr. Always Wants to be Hunted",
+        "species": "Poopybutthole",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/703.jpeg"
+    },
+    {
+        "id": 95,
+        "name": "Planetina",
+        "species": "Humanoid",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/717.jpeg"
+    },
+    {
+        "id": 96,
+        "name": "Naruto Smith",
+        "species": "Humanoid",
+        "status": "Alive",
+        "location": "Space",
+        "image": "https://rickandmortyapi.com/api/character/avatar/731.jpeg"
+    },
+    {
+        "id": 97,
+        "name": "Bruce Chutback",
+        "species": "Human",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/742.jpeg"
+    },
+    {
+        "id": 98,
+        "name": "Space Cruiser",
+        "species": "Robot",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/753.jpeg"
+    },
+    {
+        "id": 99,
+        "name": "Birdperson & Tammy's Child",
+        "species": "Humanoid",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/786.jpeg"
+    },
+    {
+        "id": 100,
+        "name": "Butter Robot",
+        "species": "Robot",
+        "status": "Alive",
+        "location": "Earth (Replacement Dimension)",
+        "image": "https://rickandmortyapi.com/api/character/avatar/826.jpeg"
+    }
+]

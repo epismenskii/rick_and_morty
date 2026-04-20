@@ -1,0 +1,154 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Share+Tech+Mono&display=swap");
+:root {
+  --orange: #39ff14;
+  --black: #060a0a;
+  --space-bg: #060a0a;
+  --portal-glow: 0 0 10px #39ff14, 0 0 25px rgba(57, 255, 20, 0.5);
+  --purple: #6e2b8c;
+  --header-bg: #040808;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+li {
+  list-style: none;
+}
+
+body {
+  font-family: "Share Tech Mono", sans-serif;
+  background: var(--space-bg);
+}
+
+.container {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  font-size: 60px;
+  color: white;
+  margin: 0 auto;
+  text-transform: uppercase;
+  font-weight: 800;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+  font-family: "Orbitron", sans-serif;
+}
+
+h2 {
+  text-align: center;
+  font-size: 28px;
+  color: white;
+  margin: 0 auto;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-family: "Orbitron", sans-serif;
+}
+
+h3 {
+  text-align: center;
+  font-size: 26px;
+  color: var(--orange);
+  margin: 0 auto;
+  text-transform: uppercase;
+  font-weight: 600;
+  text-shadow: 0 0 10px var(--orange), 0 0 20px rgba(57, 255, 20, 0.4);
+  font-family: "Orbitron", sans-serif;
+}
+
+h4 {
+  font-size: 22px;
+  color: white;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-family: "Orbitron", sans-serif;
+}
+
+strong {
+  color: var(--orange);
+  text-shadow: 0 0 12px var(--orange), 0 0 30px rgba(57, 255, 20, 0.5);
+}
+
+label {
+  font-size: 18px;
+  color: var(--orange);
+  font-family: "Share Tech Mono", monospace;
+}
+
+input {
+  width: 350px;
+  height: 50px;
+  font-size: 18px;
+  padding-left: 10px;
+  color: var(--orange);
+  background: rgba(0, 20, 5, 0.8);
+  border: 2px solid var(--orange);
+  box-shadow: 0 0 8px rgba(57, 255, 20, 0.3), inset 0 0 8px rgba(57, 255, 20, 0.05);
+  font-family: "Share Tech Mono", monospace;
+  outline: none;
+}
+input:focus {
+  box-shadow: 0 0 14px var(--orange), inset 0 0 10px rgba(57, 255, 20, 0.1);
+}
+
+.btn {
+  width: 250px;
+  height: 50px;
+  font-size: 16px;
+  cursor: pointer;
+  border: 2px solid var(--orange);
+  background: transparent;
+  color: var(--orange);
+  border-radius: 8px;
+  font-family: "Orbitron", sans-serif;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  box-shadow: 0 0 8px var(--orange), inset 0 0 8px rgba(57, 255, 20, 0.05);
+  transition: box-shadow 0.3s ease, background 0.3s ease;
+}
+.btn:hover {
+  background: rgba(57, 255, 20, 0.08);
+  box-shadow: 0 0 18px var(--orange), 0 0 40px rgba(57, 255, 20, 0.3), inset 0 0 12px rgba(57, 255, 20, 0.1);
+}
+.btn:active {
+  background: rgba(57, 255, 20, 0.15);
+  border: 2px solid var(--orange);
+}
+
+.btn-slide {
+  display: block;
+  width: 90px;
+  height: 90px;
+  background: transparent;
+  color: var(--orange);
+  font-size: 14px;
+  text-transform: uppercase;
+  border-radius: 50%;
+  font-weight: 800;
+  z-index: 1;
+  border: 3px solid var(--orange);
+  box-shadow: 0 0 12px var(--orange), inset 0 0 12px rgba(57, 255, 20, 0.1);
+  font-family: "Orbitron", sans-serif;
+  letter-spacing: 1px;
+  transition: box-shadow 0.3s ease, background 0.3s ease;
+}
+.btn-slide:hover {
+  background: rgba(57, 255, 20, 0.1) !important;
+  cursor: pointer;
+  box-shadow: 0 0 24px var(--orange), 0 0 50px rgba(57, 255, 20, 0.4), inset 0 0 16px rgba(57, 255, 20, 0.15);
+  color: white;
+}
+
+.checker {
+  color: white;
+  font-size: 30px;
+  font-family: "Share Tech Mono", monospace;
+}/*# sourceMappingURL=core.css.map */

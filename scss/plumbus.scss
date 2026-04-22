@@ -1,6 +1,7 @@
 .about_plumbus {
-    margin: 150px 150px 50px;
+    margin: 150px auto 50px;
     color: white;
+    max-width: 1200px;
     
     h2{
     font-size: 36px;
@@ -11,6 +12,7 @@
     display: flex;
     gap: 40px;
     align-items: flex-start;
+    
     .text {
     max-width: 800px;
     font-size: 20px;
